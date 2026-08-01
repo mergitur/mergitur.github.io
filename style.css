@@ -1,0 +1,481 @@
+/* ==========================================================================
+   Personal academic page
+   Type:  Newsreader (Production Type, OFL) + IBM Plex Mono (IBM, OFL)
+          Self-hosted and subset to Latin. Nothing is fetched from a CDN,
+          so the page makes zero third-party requests.
+   Edit the tokens in :root to restyle everything.
+   ========================================================================== */
+
+/* --- Fonts -------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("assets/fonts/newsreader.woff2") format("woff2-variations"),
+       url("assets/fonts/newsreader.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("assets/fonts/newsreader-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plex Mono";
+  src: url("assets/fonts/plexmono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plex Mono";
+  src: url("assets/fonts/plexmono-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Tokens ------------------------------------------------------------- */
+
+:root {
+  --paper:       #faf9f5;
+  --paper-sunk:  #f2f0e9;
+  --ink:         #15181d;
+  --ink-soft:    #545c68;
+  --ink-faint:   #8d939d;
+  --rule:        #e2e0d6;
+  --accent:      #1b3a5c;
+  --accent-soft: #e3e8ee;
+
+  --serif: "Newsreader", "Iowan Old Style", Charter, Georgia, serif;
+  --mono:  "Plex Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  --measure: 33rem;
+  --margin-col: 9.5rem;
+  --gutter: 2.75rem;
+
+  --step: 0.02em;   /* mono letterspacing */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper:       #131519;
+    --paper-sunk:  #1b1e24;
+    --ink:         #e8e5db;
+    --ink-soft:    #a5abb5;
+    --ink-faint:   #767d88;
+    --rule:        #2a2e35;
+    --accent:      #9cc0e0;
+    --accent-soft: #212d3a;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 1.5rem;
+}
+
+body {
+  margin: 0;
+  padding: 0 1.5rem 6rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.66;
+  font-synthesis-weight: none;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent-soft); color: var(--ink); }
+
+/* --- Skip link ---------------------------------------------------------- */
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  background: var(--paper);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--accent);
+}
+
+/* --- Row grid: margin column | text column ------------------------------ */
+
+.row {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, var(--measure));
+  column-gap: var(--gutter);
+  justify-content: center;
+  padding: 3rem 0;
+}
+
+/* A rule between rows, never above the first one. */
+.row + .row { border-top: 1px solid var(--rule); }
+
+.row > .margin { position: relative; }
+
+.row > .body > :first-child { margin-top: 0; }
+.row > .body > :last-child  { margin-bottom: 0; }
+
+.label {
+  position: sticky;
+  top: 1.75rem;
+  display: block;
+  text-align: right;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  padding-top: 0.5rem;
+  border-top: 2px solid var(--accent);
+}
+
+/* --- Masthead ----------------------------------------------------------- */
+
+.masthead { padding-top: 4.5rem; padding-bottom: 2.5rem; }
+
+.masthead h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.021em;
+  text-wrap: balance;
+}
+
+.masthead .role {
+  margin: 0;
+  max-width: 26rem;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+/* The portrait: one byte per pixel, straight from the kernel's entropy pool.
+   Swap in a photograph any time by replacing assets/portrait.png. */
+
+.specimen { margin: 0; }
+
+.specimen img {
+  display: block;
+  width: 100%;
+  max-width: 8rem;
+  margin-left: auto;
+  image-rendering: pixelated;
+  border: 1px solid var(--rule);
+  background: var(--paper-sunk);
+}
+
+.specimen figcaption {
+  margin-top: 0.5rem;
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  line-height: 1.55;
+  letter-spacing: var(--step);
+  color: var(--ink-faint);
+}
+
+.specimen .hash {
+  display: block;
+  margin-top: 0.3rem;
+  word-break: break-all;
+  opacity: 0.75;
+}
+
+/* --- Anchor navigation -------------------------------------------------- */
+
+.nav {
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.15rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+}
+
+.nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* --- Text --------------------------------------------------------------- */
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.28rem;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+h3 {
+  margin: 2rem 0 0.45rem;
+  font-size: 1.02rem;
+  font-weight: 600;
+}
+
+p { margin: 0 0 1.1rem; }
+
+.lede { font-size: 1.08rem; }
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.17em;
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+a:hover { text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+code, .mono {
+  font-family: var(--mono);
+  font-size: 0.82em;
+  letter-spacing: var(--step);
+}
+
+.note { color: var(--ink-soft); font-size: 0.94rem; }
+
+/* --- Contact key/value list --------------------------------------------- */
+
+.meta {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  line-height: 2.15;
+  letter-spacing: var(--step);
+  color: var(--ink-soft);
+}
+
+.meta .key {
+  display: inline-block;
+  min-width: 5.75rem;
+  color: var(--ink-faint);
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+}
+
+/* --- Publications ------------------------------------------------------- */
+
+.pubs { margin: 0; padding: 0; list-style: none; }
+
+.pubs > li {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  column-gap: 1.1rem;
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.pubs > li:first-child { border-top: 0; padding-top: 0; }
+
+.pubs .year {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-faint);
+  padding-top: 0.45em;
+}
+
+.pubs .title { display: block; font-weight: 600; line-height: 1.35; }
+
+.pubs .authors,
+.pubs .venue { display: block; font-size: 0.93rem; color: var(--ink-soft); }
+
+.pubs .venue em { font-style: italic; }
+
+.pubs .links {
+  display: block;
+  margin-top: 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.67rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.pubs .links a {
+  margin-right: 0.9rem;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-soft);
+}
+
+.pubs .links a:hover { border-bottom-color: var(--accent); }
+
+/* --- Generic entry lists (research, teaching, software, notes) ----------- */
+
+.entries { margin: 0; padding: 0; list-style: none; }
+
+.entries > li { padding: 1rem 0; border-top: 1px solid var(--rule); }
+.entries > li:first-child { border-top: 0; padding-top: 0; }
+
+.entries .head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.7rem;
+}
+
+.entries .name { font-weight: 600; }
+
+.entries .tag {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  background: var(--accent-soft);
+  padding: 0.15rem 0.42rem;
+  border-radius: 2px;
+}
+
+.entries .desc {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+/* --- Footer ------------------------------------------------------------- */
+
+.colophon {
+  margin-top: 2.5rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+
+.colophon a { color: var(--ink-faint); text-decoration-color: var(--rule); }
+
+/* --- Note pages --------------------------------------------------------- */
+
+.note-page .dateline {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 0.6rem;
+}
+
+.note-page h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 1.85rem);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.017em;
+  text-wrap: balance;
+}
+
+.backlink {
+  display: inline-block;
+  margin-top: 2.75rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-soft);
+}
+
+.backlink:hover { border-bottom-color: var(--accent); }
+
+/* --- Phones and small tablets ------------------------------------------- */
+
+@media (max-width: 46rem) {
+  body { font-size: 17.5px; line-height: 1.6; padding: 0 1.25rem 4rem; }
+
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.75rem;
+    padding: 2.25rem 0;
+  }
+
+  .label {
+    position: static;
+    display: inline-block;
+    text-align: left;
+    border-top: 0;
+    border-left: 2px solid var(--accent);
+    padding: 0 0 0 0.55rem;
+  }
+
+  .masthead { padding-top: 2.75rem; }
+
+  .masthead .margin { order: -1; }
+
+  .specimen img { max-width: 5rem; margin-left: 0; }
+  .specimen figcaption { text-align: left; }
+  .specimen .hash { display: none; }
+
+  .nav { gap: 0.5rem 1rem; font-size: 0.7rem; }
+
+  .pubs > li { grid-template-columns: minmax(0, 1fr); row-gap: 0.2rem; }
+  .pubs .year { padding-top: 0; }
+
+  .meta { line-height: 1.7; }
+  .meta li { margin-bottom: 0.5rem; }
+  .meta .key { display: block; min-width: 0; }
+
+  p, .entries .desc { hyphens: auto; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* --- Print -------------------------------------------------------------- */
+
+@media print {
+  :root {
+    --paper: #fff; --ink: #000; --ink-soft: #333;
+    --ink-faint: #666; --accent: #000; --rule: #ccc;
+  }
+  body { font-size: 10.5pt; padding: 0; }
+  .nav, .colophon, .skip, .specimen { display: none; }
+  .row { break-inside: avoid; }
+  a { text-decoration: none; }
+}
