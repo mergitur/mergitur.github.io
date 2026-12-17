@@ -12,14 +12,13 @@ it the portrait.
 ## Layout
 
 ```
-index.html                     the entire site; all sections on one page
+index.html                     the entire site (English); all sections on one page
+es/index.html                  Spanish version of the same page
 style.css                      every visual decision; tokens at the top
 .nojekyll                      serve files verbatim, no Jekyll processing
 assets/
   portrait.png                 the noise portrait (see below)
   favicon.png                  32×32 tab icon
-  cv.pdf                       linked from the Contact section
-  pgp.txt                      public key for security reports
   fonts/
     newsreader.woff2           variable, weights 400–700
     newsreader-italic.woff2    static, weight 400
@@ -27,8 +26,6 @@ assets/
     plexmono-medium.woff2      weight 500
     OFL-Newsreader.txt         licence
     OFL-IBMPlexMono.txt        licence
-notes/
-  YYYY-MM-DD-slug.html         one file per note
 ```
 
 Paths are relative and case-sensitive on the server even where they are not on

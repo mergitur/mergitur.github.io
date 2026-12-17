@@ -3,21 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Julio Hernandez-Castro — Universidad Politecnica de Madrid</title>
-<meta name="description" content="Julio Hernandez-Castro, cybersecurity researcher and professor at Universidad Politecnica de Madrid. Cryptanalysis, randomness auditing, side channels, IoT security.">
-<meta name="author" content="Julio Hernandez-Castro">
+<title>Julio Hernández-Castro — Universidad Politécnica de Madrid</title>
+<meta name="description" content="Julio Hernández-Castro, cybersecurity researcher at ETSISI, Universidad Politécnica de Madrid. Randomness and entropy auditing, cryptanalysis, side channels, IoT security.">
+<meta name="author" content="Julio Hernández-Castro">
 <meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://mergitur.github.io/">
+<link rel="alternate" hreflang="en" href="https://mergitur.github.io/">
+<link rel="alternate" hreflang="es" href="https://mergitur.github.io/es/">
 
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 
-<!-- Social preview. Replace USERNAME once the site is live. -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Julio Hernandez-Castro">
-<meta property="og:description" content="Cybersecurity research at Universidad Politécnica de Madrid.">
+<meta property="og:title" content="Julio Hernández-Castro">
+<meta property="og:description" content="Cybersecurity research at ETSISI, Universidad Politécnica de Madrid: randomness, cryptanalysis, side channels, IoT security.">
 <meta property="og:url" content="https://mergitur.github.io/">
-<meta property="og:image" content="https://mergitur.github.io/portrait.png">
+<meta property="og:image" content="https://mergitur.github.io/assets/portrait.png">
+<meta name="twitter:card" content="summary">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Julio Hernández-Castro",
+  "jobTitle": "Profesor Titular (Associate Professor) of Cybersecurity",
+  "email": "mailto:jc.hernandez.castro@upm.es",
+  "url": "https://mergitur.github.io/",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad Politécnica de Madrid",
+    "department": { "@type": "Organization", "name": "ETSISI" }
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-6432-5328",
+    "https://scholar.google.com/citations?user=XoQAX7YAAAAJ",
+    "https://dblp.org/pid/45/4009.html",
+    "https://github.com/mergitur"
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -29,7 +54,7 @@
 <header class="row masthead">
   <div class="margin">
     <figure class="specimen">
-      <img src="./portrait.png"
+      <img src="assets/portrait.png"
            alt="A square of grayscale static: 65,536 bytes read from /dev/random, drawn one byte per pixel."
            width="256" height="256">
       <figcaption>
@@ -40,24 +65,30 @@
     </figure>
   </div>
   <div class="body">
-    <h1>Julio Hernandez-Castro</h1>
+    <p class="lang"><span aria-current="true">EN</span> · <a href="es/" hreflang="es" lang="es">ES</a></p>
+    <h1>Julio Hernández-Castro</h1>
     <p class="role">
-      Professor of Cybersecurity
-      ETSISI, Universidad Politecnica de Madrid
+      Profesor Titular (Associate Professor) of Cybersecurity<br>
+      <a href="https://www.etsisi.upm.es/">ETSISI</a>, <a href="https://www.upm.es/">Universidad Politécnica de Madrid</a>
+    </p>
+    <p class="affil">
+      Director, Hardware Security Laboratory · Member, Cátedra INCIBE-UPM
     </p>
 
-    <ul class="nav">
-      <li><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#teaching">Teaching</a></li>
-      <li><a href="#software">Software</a></li>
-      <li><a href="#openings">Openings</a></li>
-      <li><a href="#notes">Notes</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#students">Students</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
+
+<main>
 
 <!-- ============================================================
      ABOUT
@@ -65,19 +96,19 @@
 <section class="row" id="about">
   <div class="margin"><span class="label">About</span></div>
   <div class="body">
-    <!-- REPLACE: two or three sentences in your own voice. -->
     <p class="lede">
       I work on the parts of cryptography that break in practice rather than on
       paper: the quality of the randomness underneath a key, the timing of the
       instruction that computes it, and the gap between what a specification
       promises and what a compiled binary actually does.
-      I spent around 15 years in the UK, most of that time at the University of Kent. I was promoted to Full Professor there in 2017, and came back to Spain in 2023. 
-         I am still Honorary Professor at Kent but not in Spain.
-         I supervise students working across cryptanalysis, random number generation and testing, embedded security, and applied privacy.
-    
     </p>
     <p>
-</p>
+      I spent around 15 years in the UK, most of them at the University of
+      Kent, where I was promoted to Full Professor in 2017. I came back to Spain
+      in 2023 and remain an Honorary Professor at Kent. I supervise students
+      working across cryptanalysis, random number generation and testing,
+      embedded security, and applied privacy.
+    </p>
   </div>
 </section>
 
@@ -136,12 +167,47 @@
   <div class="margin"><span class="label">Publications</span></div>
   <div class="body">
     <h2>Selected publications</h2>
-    <p class="note">
+    <ul class="pubs">
+      <li>
+        <span class="year">2023</span>
+        <div>
+          <span class="title">New Tricks to Old Codes: Can AI Chatbots Replace Static Code Analysis Tools?</span>
+          <span class="venue">Conference paper, ACM</span>
+          <span class="links"><a href="https://doi.org/10.1145/3590777.3590780">DOI</a></span>
+        </div>
+      </li>
+      <li>
+        <span class="year">2022</span>
+        <div>
+          <span class="title">Sensitivity and uniformity in statistical randomness tests</span>
+          <span class="venue"><em>Journal of Information Security and Applications</em></span>
+          <span class="links"><a href="https://doi.org/10.1016/j.jisa.2022.103322">DOI</a></span>
+        </div>
+      </li>
+      <li>
+        <span class="year">2022</span>
+        <div>
+          <span class="title">Efficient Detection and Recovery of Malicious PowerShell Scripts Embedded into Digital Images</span>
+          <span class="venue"><em>Security and Communication Networks</em></span>
+          <span class="links"><a href="https://doi.org/10.1155/2022/4477317">DOI</a></span>
+        </div>
+      </li>
+      <li>
+        <span class="year">2021</span>
+        <div>
+          <span class="title">On the Effectiveness of Ransomware Decryption Tools</span>
+          <span class="venue"><em>Computers &amp; Security</em></span>
+          <span class="links"><a href="https://doi.org/10.1016/j.cose.2021.102469">DOI</a></span>
+        </div>
+      </li>
+    </ul>
+    <p class="note more">
       Full list on
-      <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
-      and <a href="https://dblp.org/pid/YOUR_PID.html">DBLP</a>.
+      <a href="https://scholar.google.com/citations?user=XoQAX7YAAAAJ&amp;hl=en">Google Scholar</a>,
+      <a href="https://dblp.org/pid/45/4009.html">DBLP</a> and
+      <a href="https://orcid.org/0000-0002-6432-5328">ORCID</a>.
     </p>
-
+  </div>
 </section>
 
 <!-- ============================================================
@@ -162,11 +228,12 @@
           Materials are distributed through Moodle.
         </p>
       </li>
-      <li>
-        
+    </ul>
+
     <h3>Thesis supervision</h3>
     <p class="note">
-      I supervise TFG, TFM, and doctoral work. I have supervised or co-supervised 6 PhD thesis and I am currently supervising 2 more.
+      I supervise TFG, TFM and doctoral work. I have supervised or co-supervised
+      six PhD theses and am currently supervising two more.
     </p>
   </div>
 </section>
@@ -181,41 +248,38 @@
     <ul class="entries">
       <li>
         <div class="head">
-          <span class="StringENT"><a href="https://github.com/mergitur/StringENT">StringENT</a></span>
+          <span class="name"><a href="https://github.com/mergitur/StringENT">StringENT</a></span>
           <span class="tag">C · MIT</span>
         </div>
-        <p class="desc">A lightweight battery of randomness tests that builds on top of the ENT battery, but producing proper p-values and with a couple extra tests.
-        For anyone who does not want to be fooled by randomness :-)</p>
+        <p class="desc">
+          A lightweight battery of randomness tests built on top of ENT, but
+          producing proper p-values and adding a couple of extra tests. For
+          anyone who does not want to be fooled by randomness.
+        </p>
       </li>
-      </ul>
+    </ul>
   </div>
 </section>
 
 <!-- ============================================================
      STUDENTS & OPENINGS
      ============================================================ -->
-<section class="row" id="openings">
-  <div class="margin"><span class="label">Openings</span></div>
+<section class="row" id="students">
+  <div class="margin"><span class="label">Students</span></div>
   <div class="body">
     <h2>Students and open positions</h2>
     <p>
-      <!-- REPLACE with your current situation. Be concrete: vague invitations
-           generate more mail and worse matches. -->
-      I am currently taking new doctoral students. Funded
-      positions, when open, are listed here with a deadline. </p>
-    <p>
-      If you want to work with me, send one email containing: what you have
-      built or broken, a link to it, and which of the topics above you want to
-      work on and why. Applications that could have been sent to anyone will not
-      get a reply.
+      I am currently taking new doctoral students. Funded positions, when open,
+      are listed here with a deadline.
     </p>
-
+    <p>
+      If you would like to work with me, send one email containing what you
+      have built or broken, a link to it, and which of the topics above you want
+      to work on and why. Generic applications are unlikely to get a reply.
+    </p>
   </div>
 </section>
 
-<!-- ============================================================
-     NOTES — each entry links to a file in notes/
-     ============================================================ -->
 <!-- ============================================================
      CONTACT
      ============================================================ -->
@@ -226,27 +290,30 @@
     <ul class="meta">
       <li><span class="key">Email</span> <a href="mailto:jc.hernandez.castro@upm.es">jc.hernandez.castro@upm.es</a></li>
       <li><span class="key">Office</span> ETSISI, Campus Sur UPM, Madrid</li>
-      <li><span class="key">Scholar</span> <a href="https://scholar.google.com/citations?user=XoQAX7YAAAAJ&hl=en">profile</a></li>
+      <li><span class="key">Scholar</span> <a href="https://scholar.google.com/citations?user=XoQAX7YAAAAJ&amp;hl=en">Google Scholar profile</a></li>
       <li><span class="key">ORCID</span> <a href="https://orcid.org/0000-0002-6432-5328">0000-0002-6432-5328</a></li>
       <li><span class="key">DBLP</span> <a href="https://dblp.org/pid/45/4009.html">DBLP profile</a></li>
       <li><span class="key">GitHub</span> <a href="https://github.com/mergitur">mergitur</a></li>
-      <li><span class="key">CV</span> <a href="assets/cv.pdf">PDF</a></li>
     </ul>
 
     <h3>Reporting a vulnerability</h3>
     <p class="note">
-      <!-- Add a PGP key at assets/pgp.txt if you want encrypted reports. -->
-      For security reports, email the address above. PGP key:
-      <a href="assets/pgp.txt">assets/pgp.txt</a>, fingerprint
-      <code>0000 0000 0000 0000</code>.
-    </p>
-
-    <p class="colophon">
-      Last updated 1 August 2026 · Hand-written HTML · No trackers, no cookies, no external requests<br>
-      Set in Newsreader and IBM Plex Mono, both under the SIL Open Font License
+      For security reports, email the address above.
     </p>
   </div>
 </section>
+
+</main>
+
+<footer class="row footer">
+  <div class="margin"></div>
+  <div class="body">
+    <p class="colophon">
+      Last updated December 2026 · Hand-written HTML · No trackers, no cookies, no external requests<br>
+      Set in Newsreader and IBM Plex Mono, both under the SIL Open Font License
+    </p>
+  </div>
+</footer>
 
 </body>
 </html>

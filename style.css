@@ -128,7 +128,12 @@ body {
 }
 
 /* A rule between rows, never above the first one. */
-.row + .row { border-top: 1px solid var(--rule); }
+.row + .row,
+main > .row:first-child,
+.footer { border-top: 1px solid var(--rule); }
+
+.footer { padding-top: 2rem; }
+.footer .colophon { margin-top: 0; }
 
 .row > .margin { position: relative; }
 
@@ -165,11 +170,34 @@ body {
 
 .masthead .role {
   margin: 0;
-  max-width: 26rem;
   color: var(--ink-soft);
   font-size: 1.05rem;
   line-height: 1.5;
 }
+
+.masthead .role a { color: inherit; text-decoration-color: var(--rule); }
+.masthead .role a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+.masthead .affil {
+  margin: 0.55rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  line-height: 1.7;
+  color: var(--ink-faint);
+}
+
+.masthead .lang {
+  margin: 0 0 0.9rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-faint);
+}
+
+.masthead .lang a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+.masthead .lang a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.masthead .lang [aria-current] { color: var(--accent); font-weight: 500; }
 
 /* The portrait: one byte per pixel, straight from the kernel's entropy pool.
    Swap in a photograph any time by replacing assets/portrait.png. */
@@ -180,6 +208,8 @@ body {
   display: block;
   width: 100%;
   max-width: 8rem;
+  height: auto;
+  aspect-ratio: 1 / 1;
   margin-left: auto;
   image-rendering: pixelated;
   border: 1px solid var(--rule);
@@ -316,6 +346,8 @@ code, .mono {
 }
 
 .pubs .title { display: block; font-weight: 600; line-height: 1.35; }
+
+.note.more { margin-top: 1.25rem; }
 
 .pubs .authors,
 .pubs .venue { display: block; font-size: 0.93rem; color: var(--ink-soft); }
@@ -475,7 +507,7 @@ code, .mono {
     --ink-faint: #666; --accent: #000; --rule: #ccc;
   }
   body { font-size: 10.5pt; padding: 0; }
-  .nav, .colophon, .skip, .specimen { display: none; }
+  .nav, .lang, .colophon, .skip, .specimen { display: none; }
   .row { break-inside: avoid; }
   a { text-decoration: none; }
 }
