@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julio Hernández-Castro — Universidad Politécnica de Madrid</title>
+<meta name="description" content="Julio Hernández-Castro, investigador en ciberseguridad en la ETSISI, Universidad Politécnica de Madrid. Auditoría de aleatoriedad y entropía, criptoanálisis, canales laterales, seguridad IoT.">
+<meta name="author" content="Julio Hernández-Castro">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://mergitur.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://mergitur.github.io/">
+<link rel="alternate" hreflang="es" href="https://mergitur.github.io/es/">
+
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Julio Hernández-Castro">
+<meta property="og:description" content="Investigación en ciberseguridad en la ETSISI, Universidad Politécnica de Madrid: aleatoriedad, criptoanálisis, canales laterales, seguridad IoT.">
+<meta property="og:url" content="https://mergitur.github.io/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://mergitur.github.io/assets/portrait.png">
+<meta name="twitter:card" content="summary">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Julio Hernández-Castro",
+  "jobTitle": "Profesor Titular de Ciberseguridad",
+  "email": "mailto:jc.hernandez.castro@upm.es",
+  "url": "https://mergitur.github.io/es/",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad Politécnica de Madrid",
+    "department": { "@type": "Organization", "name": "ETSISI" }
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-6432-5328",
+    "https://scholar.google.com/citations?user=XoQAX7YAAAAJ",
+    "https://dblp.org/pid/45/4009.html",
+    "https://github.com/mergitur"
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#about">Saltar al contenido</a>
+
+<!-- ============================================================
+     MASTHEAD
+     ============================================================ -->
+<header class="row masthead">
+  <div class="margin">
+    <figure class="specimen">
+      <img src="../assets/portrait.png"
+           alt="Un cuadrado de ruido en escala de grises: 65.536 bytes leídos de /dev/random, un byte por píxel."
+           width="256" height="256">
+      <figcaption>
+        65.536 B · /dev/random<br>
+        256 × 256 a 8 bpp · χ² 258.3 / 255 df
+        <span class="hash">fdf88914a427a820bceec3621dc0a9a7d9cd7285aae5b46269c391acf941d7b1</span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="body">
+    <p class="lang"><a href="../" hreflang="en" lang="en">EN</a> · <span aria-current="true">ES</span></p>
+    <h1>Julio Hernández-Castro</h1>
+    <p class="role">
+      Profesor Titular de Ciberseguridad<br>
+      <a href="https://www.etsisi.upm.es/">ETSISI</a>, <a href="https://www.upm.es/">Universidad Politécnica de Madrid</a>
+    </p>
+    <p class="affil">
+      Director del Hardware Security Laboratory · Miembro de la Cátedra INCIBE-UPM
+    </p>
+
+    <nav aria-label="Secciones">
+      <ul class="nav">
+        <li><a href="#research">Investigación</a></li>
+        <li><a href="#publications">Publicaciones</a></li>
+        <li><a href="#teaching">Docencia</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#students">Estudiantes</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section class="row" id="about">
+  <div class="margin"><span class="label">Sobre mí</span></div>
+  <div class="body">
+    <p class="lede">
+      Trabajo en las partes de la criptografía que fallan en la práctica, no
+      sobre el papel: la calidad de la aleatoriedad que hay debajo de una clave,
+      el tiempo que tarda la instrucción que la calcula y la distancia entre lo
+      que promete una especificación y lo que hace de verdad un binario
+      compilado.
+    </p>
+    <p>
+      Pasé unos 15 años en el Reino Unido, la mayor parte en la University of
+      Kent, donde fui promocionado a Full Professor en 2017. Volví a España en
+      2023 y sigo siendo Honorary Professor en Kent. Dirijo a estudiantes que
+      trabajan en criptoanálisis, generación y evaluación de números
+      aleatorios, seguridad de sistemas empotrados y privacidad aplicada.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     RESEARCH
+     ============================================================ -->
+<section class="row" id="research">
+  <div class="margin"><span class="label">Investigación</span></div>
+  <div class="body">
+    <h2>Líneas de investigación</h2>
+    <ul class="entries">
+      <li>
+        <div class="head"><span class="name">Auditoría de aleatoriedad y entropía</span></div>
+        <p class="desc">
+          Evaluación de fuentes de entropía frente a SP 800-90B y AIS 20/31, y
+          medida de la distancia entre la min-entropía acreditada y la real en
+          generadores desplegados.
+        </p>
+      </li>
+      <li>
+        <div class="head"><span class="name">Criptoanálisis de retículos e implementaciones postcuánticas</span></div>
+        <p class="desc">
+          Algoritmos de reducción y su planificación, y seguridad de las
+          implementaciones de los esquemas postcuánticos estandarizados.
+        </p>
+      </li>
+      <li>
+        <div class="head"><span class="name">Análisis binario de primitivas criptográficas</span></div>
+        <p class="desc">
+          Identificación y clasificación a gran escala de código criptográfico en
+          binarios sin símbolos.
+        </p>
+      </li>
+      <li>
+        <div class="head"><span class="name">Canales laterales y tiempos microarquitecturales</span></div>
+        <p class="desc">
+          Tiempos dependientes de los datos en código de tiempo constante,
+          incluidos los efectos que introduce el hardware y no el algoritmo.
+        </p>
+      </li>
+      <li>
+        <div class="head"><span class="name">Seguridad IoT y de protocolos inalámbricos</span></div>
+        <p class="desc">
+          Pilas Bluetooth Low Energy y firmware empotrado, con divulgación
+          coordinada de lo que encontramos.
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     PUBLICATIONS — newest first. Copy one <li> block per paper.
+     ============================================================ -->
+<section class="row" id="publications">
+  <div class="margin"><span class="label">Publicaciones</span></div>
+  <div class="body">
+    <h2>Publicaciones seleccionadas</h2>
+    <ul class="pubs">
+      <li>
+        <span class="year">2023</span>
+        <div>
+          <span class="title">New Tricks to Old Codes: Can AI Chatbots Replace Static Code Analysis Tools?</span>
+          <span class="venue">Artículo de congreso, ACM</span>
+          <span class="links"><a href="https://doi.org/10.1145/3590777.3590780">DOI</a></span>
+        </div>
+      </li>
+      <li>
+        <span class="year">2022</span>
+        <div>
+          <span class="title">Sensitivity and uniformity in statistical randomness tests</span>
+          <span class="venue"><em>Journal of Information Security and Applications</em></span>
+          <span class="links"><a href="https://doi.org/10.1016/j.jisa.2022.103322">DOI</a></span>
+        </div>
+      </li>
+      <li>
+        <span class="year">2022</span>
+        <div>
+          <span class="title">Efficient Detection and Recovery of Malicious PowerShell Scripts Embedded into Digital Images</span>
+          <span class="venue"><em>Security and Communication Networks</em></span>
+          <span class="links"><a href="https://doi.org/10.1155/2022/4477317">DOI</a></span>
+        </div>
+      </li>
+      <li>
+        <span class="year">2021</span>
+        <div>
+          <span class="title">On the Effectiveness of Ransomware Decryption Tools</span>
+          <span class="venue"><em>Computers &amp; Security</em></span>
+          <span class="links"><a href="https://doi.org/10.1016/j.cose.2021.102469">DOI</a></span>
+        </div>
+      </li>
+    </ul>
+    <p class="note more">
+      Lista completa en
+      <a href="https://scholar.google.com/citations?user=XoQAX7YAAAAJ&amp;hl=es">Google Scholar</a>,
+      <a href="https://dblp.org/pid/45/4009.html">DBLP</a> y
+      <a href="https://orcid.org/0000-0002-6432-5328">ORCID</a>.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     TEACHING
+     ============================================================ -->
+<section class="row" id="teaching">
+  <div class="margin"><span class="label">Docencia</span></div>
+  <div class="body">
+    <h2>Asignaturas</h2>
+    <ul class="entries">
+      <li>
+        <div class="head">
+          <span class="name">Auditoría Técnica de Seguridad</span>
+          <span class="tag">AUTS · ETSISI</span>
+        </div>
+        <p class="desc">
+          Auditoría de seguridad práctica: metodología, herramientas e informes.
+          Los materiales se distribuyen a través de Moodle.
+        </p>
+      </li>
+    </ul>
+
+    <h3>Dirección de trabajos y tesis</h3>
+    <p class="note">
+      Dirijo TFG, TFM y tesis doctorales. He dirigido o codirigido seis tesis
+      doctorales y actualmente dirijo dos más.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     SOFTWARE — only list what is actually public.
+     ============================================================ -->
+<section class="row" id="software">
+  <div class="margin"><span class="label">Software</span></div>
+  <div class="body">
+    <h2>Herramientas</h2>
+    <ul class="entries">
+      <li>
+        <div class="head">
+          <span class="name"><a href="https://github.com/mergitur/StringENT">StringENT</a></span>
+          <span class="tag">C · MIT</span>
+        </div>
+        <p class="desc">
+          Una batería ligera de tests de aleatoriedad construida sobre ENT, que
+          produce p-valores correctos y añade un par de tests más. Para quien no
+          quiera dejarse engañar por el azar.
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     STUDENTS & OPENINGS
+     ============================================================ -->
+<section class="row" id="students">
+  <div class="margin"><span class="label">Estudiantes</span></div>
+  <div class="body">
+    <h2>Estudiantes y plazas abiertas</h2>
+    <p>
+      Actualmente acepto nuevos doctorandos. Las plazas financiadas, cuando las
+      haya, aparecerán aquí con su fecha límite.
+    </p>
+    <p>
+      Si quieres trabajar conmigo, envíame un único correo con lo que has
+      construido o roto, un enlace a ello, y en cuál de los temas anteriores
+      quieres trabajar y por qué. Es poco probable que las solicitudes
+      genéricas reciban respuesta.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section class="row" id="contact">
+  <div class="margin"><span class="label">Contacto</span></div>
+  <div class="body">
+    <h2>Contacto</h2>
+    <ul class="meta">
+      <li><span class="key">Correo</span> <a href="mailto:jc.hernandez.castro@upm.es">jc.hernandez.castro@upm.es</a></li>
+      <li><span class="key">Despacho</span> ETSISI, Campus Sur UPM, Madrid</li>
+      <li><span class="key">Scholar</span> <a href="https://scholar.google.com/citations?user=XoQAX7YAAAAJ&amp;hl=es">perfil de Google Scholar</a></li>
+      <li><span class="key">ORCID</span> <a href="https://orcid.org/0000-0002-6432-5328">0000-0002-6432-5328</a></li>
+      <li><span class="key">DBLP</span> <a href="https://dblp.org/pid/45/4009.html">perfil de DBLP</a></li>
+      <li><span class="key">GitHub</span> <a href="https://github.com/mergitur">mergitur</a></li>
+    </ul>
+
+    <h3>Notificar una vulnerabilidad</h3>
+    <p class="note">
+      Para notificar problemas de seguridad, escribe a la dirección de arriba.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="row footer">
+  <div class="margin"></div>
+  <div class="body">
+    <p class="colophon">
+      Actualizado en diciembre de 2026 · HTML escrito a mano · Sin rastreadores, sin cookies, sin peticiones externas<br>
+      Compuesto en Newsreader e IBM Plex Mono, ambas bajo la SIL Open Font License
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
